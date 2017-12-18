@@ -1,4 +1,3 @@
-Welcome to the deeplearning_nl wiki!
 # installation
 make sure that you have python 3.5 or higher, if not install anaconda which has many libraries preinstalled. 
 

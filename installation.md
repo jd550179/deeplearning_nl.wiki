@@ -7,6 +7,8 @@ https://www.anaconda.com/download/
 
 https://www.tensorflow.org/install/install_windows
 
+note that you have to install cuda 8 for the gpu version
+
 next install keras with the following command in you prompt
 
 ` pip install keras `
